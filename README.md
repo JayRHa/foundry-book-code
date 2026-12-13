@@ -36,6 +36,10 @@ as a file you can run, plus a handful of extra examples that came out of writing
 
 ## Quickstart
 
+Chapter 16 has a separate [compatibility note](ch16-evaluations/red_team.py). The snapshot covers the base evaluation package only. Use a separate environment for optional extras.
+
+For a repeatable dependency set, use Python 3.12 on Linux x86-64 in a fresh virtual environment. From the repository root run `python -m pip install -r requirements.txt -c constraints-py312.txt`. The [December 2026 snapshot](constraints-py312.txt) includes transitive dependencies. It was checked with the package resolver. Cloud resources, model availability and permissions still need separate verification.
+
 ```bash
 git clone https://github.com/JayRHa/foundry-book-code
 cd foundry-book-code
